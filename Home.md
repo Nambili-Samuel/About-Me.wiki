@@ -5,7 +5,15 @@ I was born in Oshikango, Namibia in a strict family and I grew up surrounded by 
 
 One of the most significant events in my life was my military training. As a young man, I was drawn to the idea of serving my country and protecting her people. I underwent rigorous training, courses, and discipline. It was during this time that I developed a strong sense of commitment and dedication as a professional military personnel. Military helped me to learn discipline, teamwork, and leadership. It was through my military training that I learned the importance of sacrifice and how to work towards a target goal.
 
-My military experience has been a defining moment in my life, it taught me valuable life lessons that I continue to apply in my everyday life. It also helped me to become a better leader, a more disciplined person, and a more patriotic citizen.
+<div style="overflow: hidden; clear: both;">
+    <div style="float: left; margin-right: 10px;">
+        <img src="[image_url](https://buffer.com/cdn-cgi/image/w=1000,fit=contain,q=90,f=auto/library/content/images/size/w1200/2023/10/free-images.jpg)" alt="Image" style="width: 200px; height: 200px;">
+    </div>
+    <div style="overflow: hidden;">
+        <p>Caption text goes here...</p>
+        <p>Additional text...</p>
+    </div>
+</div>My military experience has been a defining moment in my life, it taught me valuable life lessons that I continue to apply in my everyday life. It also helped me to become a better leader, a more disciplined person, and a more patriotic citizen.
 
 Throughout my service in the Namibian Defence Force (NDF), I have demonstrated proficiency in emergency medicine, trauma care, and patient evacuation, contributing to mission success and the well-being of fellow service members. As a combat medic, I provide frontline medical support to military personnel in combat and training environments. My responsibilities include:
 
