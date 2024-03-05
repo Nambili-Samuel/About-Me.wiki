@@ -6,8 +6,10 @@ I am a trained physician with extensive experience providing medical care and pu
 
 ## Education
 
-- Bachelor of Science in Nursing, [University Name], [Year of Graduation]
-- Advanced Combat Medic Course, [Military Medical Training Center], [Year]
+- Computer Programming, [Instutute of Information and Technology], [2012-]
+- Big Data, [Istanbul University], [2014-]
+- Bioengineering, [Cyprus International University], [2017-]
+- Master of Medicines (MMed), [Kharkiv National Medical University], [2021]
 
 ## Military Experience
 
