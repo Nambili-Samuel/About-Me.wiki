@@ -5,15 +5,11 @@
 I am a trained physician with extensive experience providing medical care and public healthcare. Throughout my service in the Namibian Defence Force (NDF), I have demonstrated proficiency in emergency medicine, trauma care, and patient evacuation, contributing to mission success and the well-being of fellow service members. As a combat medic, I provide frontline medical support to military personnel in combat and training environments. My responsibilities include:
 
 - Administering emergency medical treatment and dispersing treatment to members of the armed forces.
-- Conducting triage and prioritizing casualties for evacuation to higher levels of care.
-- Operating medical evacuation vehicles and coordinating casualty evacuation missions under fire.
-- Training and mentoring junior medics in medical procedures and combat casualty care.
-As a clinic nurse, I managed the daily operations of a medical clinic on a forward operating base. My responsibilities included:
-
-- Providing primary care services to military personnel, including sick call, immunizations, and preventive health screenings.
+- Observing medical procedures, combat casualty care, and evacuation.
+- Providing primary care services, including sick calls, immunizations, and preventive health screenings.
 - Conducting medical assessments and managing minor illnesses and injuries.
 - Assisting with medical readiness activities, including physical exams and deployment screenings.
-- Collaborating with physicians and other healthcare providers to ensure comprehensive patient care.
+- Collaborating with other healthcare providers to ensure comprehensive patient care.
 
 ## Education
 
