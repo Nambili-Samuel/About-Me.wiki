@@ -5,15 +5,14 @@ I was born in Oshikango, Namibia in a strict family and I grew up surrounded by 
 
 One of the most significant events in my life was my military training. As a young man, I was drawn to the idea of serving my country and protecting her people. I underwent rigorous training, courses, and discipline. It was during this time that I developed a strong sense of commitment and dedication as a professional military personnel. Military helped me to learn discipline, teamwork, and leadership. It was through my military training that I learned the importance of sacrifice and how to work towards a target goal.
 
-<div style="overflow: hidden; clear: both;">
-    <div style="float: left; margin-right: 10px;">
-        <img src="https://buffer.com/cdn-cgi/image/w=1000,fit=contain,q=90,f=auto/library/content/images/size/w1200/2023/10/free-images.jpg" alt="Image" style="width: 200px; height: 200px;">
-    </div>
-    <div style="overflow: hidden;">
-        <p>Caption text goes here...</p>
-        <p>Additional text...</p>
-    </div>
-</div>My military experience has been a defining moment in my life, it taught me valuable life lessons that I continue to apply in my everyday life. It also helped me to become a better leader, a more disciplined person, and a more patriotic citizen.
+</div><div class="mw-parser-output">
+<div class="figure" style="background-color: white; border: thin solid silver; color: #333333; float: right; font-family: &quot;gill sans mt&quot;, &quot;gill sans&quot;, &quot;my gill sans&quot;, sans-serif; font-style: italic; margin: 0.5em; padding: 0.5em; text-align: center; width: 170.109px;">
+<div style="font-size: 0.9em;">
+<a href="https://www.sciencetechniz.com/2018/11/insight-mission.html" target="_blank"><img alt="Van Zyl" class="scaled" src="https://buffer.com/cdn-cgi/image/w=1000,fit=contain,q=90,f=auto/library/content/images/size/w1200/2023/10/free-images.jpg" style="max-width: none; overflow: auto; width: 155px;" /></a></div>
+<div>
+<span style="font-size: x-small;">Dr. Jakob Japie van Zyl.</span></div>
+</div>
+My military experience has been a defining moment in my life, it taught me valuable life lessons that I continue to apply in my everyday life. It also helped me to become a better leader, a more disciplined person, and a more patriotic citizen.
 
 Throughout my service in the Namibian Defence Force (NDF), I have demonstrated proficiency in emergency medicine, trauma care, and patient evacuation, contributing to mission success and the well-being of fellow service members. As a combat medic, I provide frontline medical support to military personnel in combat and training environments. My responsibilities include:
 
