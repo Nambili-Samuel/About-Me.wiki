@@ -3,6 +3,12 @@
 ## About Me
 
 I am a trained physician with extensive experience providing medical care and public healthcare. Throughout my service in the Namibian Defence Force (NDF), I have demonstrated proficiency in emergency medicine, trauma care, and patient evacuation, contributing to mission success and the well-being of fellow service members.
+As a combat medic, I provide frontline medical support to military personnel in combat and training environments. My responsibilities include:
+
+- Administering emergency medical treatment to wounded soldiers on the battlefield, including hemorrhage control, airway management, and wound care.
+- Conducting triage and prioritizing casualties for evacuation to higher levels of care.
+- Operating medical evacuation vehicles and coordinating casualty evacuation missions under fire.
+- Training and mentoring junior medics in medical procedures and combat casualty care.
 
 ## Education
 
@@ -16,13 +22,6 @@ I am a trained physician with extensive experience providing medical care and pu
 ### Combat Medic, [Army Battle School], [2002] - 2008
 ### Military Police, [Suiderhof Military Base], [2008] - 2012
 ### Defence Intelligence [Ministry of Defence], [2012] - 2014
-
-As a combat medic, I provide frontline medical support to military personnel in combat and training environments. My responsibilities include:
-
-- Administering emergency medical treatment to wounded soldiers on the battlefield, including hemorrhage control, airway management, and wound care.
-- Conducting triage and prioritizing casualties for evacuation to higher levels of care.
-- Operating medical evacuation vehicles and coordinating casualty evacuation missions under fire.
-- Training and mentoring junior medics in medical procedures and combat casualty care.
 
 ### Clinic Nurse, Forward Operating Base (FOB) Medical Clinic, [Start Date] - [End Date]
 
