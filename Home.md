@@ -32,7 +32,7 @@ I am a dedicated military medic with extensive experience providing medical care
 - [National Institutes of Health - Certification](https://github.com/nambilisamuel/Certifications/blob/main/Clinical%20Pharmacology.pdf)
 - [World Health Organization - Certification](https://github.com/nambilisamuel/Certifications/blob/main/Epidemiology%20-%20WHO.pdf)
 - [Harvard School of Medicine - Certification](https://github.com/nambilisamuel/Certifications/blob/main/Havard%20School%20of%20Medicine.pdf)
-- [Johns Hopkins University - Certification](https://github.com/nambilisamuel/Certifications/blob/main/Immuno-engineering.pdf)
+- [Johns Hopkins University School of Medicine - Certification](https://github.com/nambilisamuel/Certifications/blob/main/Immuno-engineering.pdf)
 - [Medical Library Association - Certification](https://github.com/nambilisamuel/Certifications/blob/main/Medical%20Library%20Association.pdf)
 - [Next-Generation Sequencing - Certification](https://github.com/nambilisamuel/Certifications/blob/main/Next-Generation%20Sequencing.pdf)
 - [Stanford University School of Medicine - Certification](https://github.com/nambilisamuel/Certifications/blob/main/HealthPro%20Advantage.pdf)
