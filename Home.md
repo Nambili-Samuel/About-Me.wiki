@@ -27,18 +27,17 @@ As a lifelong learner committed to excellence and staying ahead of the curve in 
 
 I am a dedicated military medic with extensive experience providing medical care in challenging and austere environments. Throughout my service, I have demonstrated proficiency in emergency medicine, trauma care, and patient evacuation, contributing to mission success and the well-being of fellow service members.
 
-- [Association for Molecular Pathology Certificate](link_to_pdf)
-- [Biosimilar Insulin Certificate](link_to_pdf)
-- [Clinical Pharmacology Certificate](link_to_pdf)
-- [Emergency and Critical Care Certificate](link_to_pdf)
-- [Epidemiology - WHO Certificate](link_to_pdf)
-- [Harvard School of Medicine Certificate](link_to_pdf)
-- [HealthPro Advantage Certificate](link_to_pdf)
-- [Immuno-engineering Certificate](link_to_pdf)
-- [Medical Library Association Certificate](link_to_pdf)
-- [Next-Generation Sequencing Certificate](link_to_pdf)
-- [Stanford University School of Medicine - Cancer Certificate](link_to_pdf)
-- [Stanford University School of Medicine Transcript Credit Summary Certificate](link_to_pdf)
+- [Association for Molecular Pathology - Certificate](https://github.com/nambilisamuel/Certifications/blob/main/Association%20for%20Molecular%20Pathology.pdf)
+- [International Diabetes Federation- Certificate](https://github.com/nambilisamuel/Certifications/blob/main/Biosimilar%20Insulin.pdf)
+- [National Institutes of Health - Certificate](https://github.com/nambilisamuel/Certifications/blob/main/Clinical%20Pharmacology.pdf)
+- [Emergency and Critical Care - Certificate](https://github.com/nambilisamuel/Certifications/blob/main/Emergency%20and%20Critical%20Care.pdf)
+- [Epidemiology - WHO Certificate](https://github.com/nambilisamuel/Certifications/blob/main/Epidemiology%20-%20WHO.pdf)
+- [Harvard School of Medicine - Certificate](https://github.com/nambilisamuel/Certifications/blob/main/Havard%20School%20of%20Medicine.pdf)
+- [Johns Hopkins University School of Medicine - Certificate](https://github.com/nambilisamuel/Certifications/blob/main/Immuno-engineering.pdf)
+- [Medical Library Association - Certificate](https://github.com/nambilisamuel/Certifications/blob/main/Medical%20Library%20Association.pdf)
+- [Next-Generation Sequencing - Certificate](https://github.com/nambilisamuel/Certifications/blob/main/Next-Generation%20Sequencing.pdf)
+- [Stanford University School of Medicine - Certificate](https://github.com/nambilisamuel/Certifications/blob/main/HealthPro%20Advantage.pdf)
+- [Stanford University School of Medicine - Transcript Summary](https://github.com/nambilisamuel/Certifications/blob/main/Stanford%20University%20School%20of%20Medicine%20Transcript%20Credit%20Summary.pdf)
 
 ## Experience
 
