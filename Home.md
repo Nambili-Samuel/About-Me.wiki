@@ -13,7 +13,9 @@ I am a trained physician with extensive experience providing medical care and pu
 
 ## Military Experience
 
-### Combat Medic, [Unit Name], [Start Date] - Present
+### Combat Medic, [Army Battle School], [2002] - 2008
+### Military Police, [Suiderhof Military Base], [2008] - 2012
+### Defence Intelligence [Ministry of Defence], [2012] - 2014
 
 As a combat medic, I provide frontline medical support to military personnel in combat and training environments. My responsibilities include:
 
