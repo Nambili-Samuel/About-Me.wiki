@@ -8,6 +8,12 @@ I am a trained physician with extensive experience providing medical care and pu
 - Conducting triage and prioritizing casualties for evacuation to higher levels of care.
 - Operating medical evacuation vehicles and coordinating casualty evacuation missions under fire.
 - Training and mentoring junior medics in medical procedures and combat casualty care.
+As a clinic nurse, I managed the daily operations of a medical clinic on a forward operating base. My responsibilities included:
+
+- Providing primary care services to military personnel, including sick call, immunizations, and preventive health screenings.
+- Conducting medical assessments and managing minor illnesses and injuries.
+- Assisting with medical readiness activities, including physical exams and deployment screenings.
+- Collaborating with physicians and other healthcare providers to ensure comprehensive patient care.
 
 ## Education
 
@@ -16,18 +22,11 @@ I am a trained physician with extensive experience providing medical care and pu
 - Bioengineering, [Cyprus International University](https://www.ciu.edu.tr/en), [2017-]
 - Master of Medicines (MMed), [Kharkiv National Medical University](https://knmu.edu.ua/en/), [2021]
 
-## Military Experience
+## Experience
 
 ### Combat Medic, [Army Battle School], [2002] - 2008
 ### Military Police, [Suiderhof Military Base], [2008] - 2012
 ### Defence Intelligence [Ministry of Defence], [2012] - 2014
-
-As a clinic nurse, I managed the daily operations of a medical clinic on a forward operating base. My responsibilities included:
-
-- Providing primary care services to military personnel, including sick call, immunizations, and preventive health screenings.
-- Conducting medical assessments and managing minor illnesses and injuries.
-- Assisting with medical readiness activities, including physical exams and deployment screenings.
-- Collaborating with physicians and other healthcare providers to ensure comprehensive patient care.
 
 ## Skills
 
