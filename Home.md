@@ -6,10 +6,10 @@ I am a trained physician with extensive experience providing medical care and pu
 
 ## Education
 
-- Computer Programming, [Instutute of Information and Technology], [2012-]
-- Big Data, [Istanbul University], [2014-]
-- Bioengineering, [Cyprus International University], [2017-]
-- Master of Medicines (MMed), [Kharkiv National Medical University], [2021]
+- Computer Programming, Institute of Information and Technology, [2012]
+- Big Data, [Istanbul University](https://www.istanbul.edu.tr/en/), [2014]
+- Bioengineering, [Cyprus International University](https://www.ciu.edu.tr/en), [2017-]
+- Master of Medicines (MMed), [Kharkiv National Medical University](https://knmu.edu.ua/en/), [2021]
 
 ## Military Experience
 
