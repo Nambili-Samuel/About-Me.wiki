@@ -42,7 +42,7 @@ Developed and implemented a comprehensive TCCC training program for unit personn
 
 Led a team of medics in conducting medical readiness assessments and health screenings for deploying units, ensuring personnel readiness for operational deployments.
 
-## Awards & Decorations
+## Certifications
 
 - Combat Medical Badge
 - Army Commendation Medal (x2)
@@ -50,6 +50,6 @@ Led a team of medics in conducting medical readiness assessments and health scre
 
 ## Contact
 
-- Email: mariarodriguez@example.com
-- LinkedIn: [linkedin.com/in/mariarodriguez]
-- Website: [www.medicmariarodriguez.com]
+- Email: samuelnambili@gmail.com
+- LinkedIn: [linkedin.com/in/nambilisamuel]
+- Website: [www.sciencetechniz.com]
