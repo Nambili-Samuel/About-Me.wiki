@@ -22,6 +22,22 @@ Throughout my service in the Namibian Defence Force (NDF), I have demonstrated p
 - Big Data, [Istanbul University](https://www.istanbul.edu.tr/en/), [2014]
 - Bioengineering, [Cyprus International University](https://www.ciu.edu.tr/en), [2017-]
 - Master of Medicines (MMed), [Kharkiv National Medical University](https://knmu.edu.ua/en/), [2021]
+As a lifelong learner committed to excellence in my field, I have pursued a diverse range of certifications to continually expand my knowledge and skills. These certifications represent not only my dedication to professional development but also my passion for staying abreast of the latest advancements in healthcare and medical science. Each certificate signifies hours of rigorous study, practical application, and a commitment to upholding the highest standards of patient care. I am proud to share these achievements as a testament to my ongoing pursuit of excellence in service to others.
+
+I am a dedicated military medic with extensive experience providing medical care in challenging and austere environments. Throughout my service, I have demonstrated proficiency in emergency medicine, trauma care, and patient evacuation, contributing to mission success and the well-being of fellow service members.
+
+- [Association for Molecular Pathology Certificate](link_to_pdf)
+- [Biosimilar Insulin Certificate](link_to_pdf)
+- [Clinical Pharmacology Certificate](link_to_pdf)
+- [Emergency and Critical Care Certificate](link_to_pdf)
+- [Epidemiology - WHO Certificate](link_to_pdf)
+- [Harvard School of Medicine Certificate](link_to_pdf)
+- [HealthPro Advantage Certificate](link_to_pdf)
+- [Immuno-engineering Certificate](link_to_pdf)
+- [Medical Library Association Certificate](link_to_pdf)
+- [Next-Generation Sequencing Certificate](link_to_pdf)
+- [Stanford University School of Medicine - Cancer Certificate](link_to_pdf)
+- [Stanford University School of Medicine Transcript Credit Summary Certificate](link_to_pdf)
 
 ## Experience
 
@@ -59,51 +75,3 @@ Led a team of medics in conducting medical readiness assessments and health scre
 - LinkedIn: [linkedin.com/in/nambilisamuel]
 - Website: [www.sciencetechniz.com]
 
-
-
-
-As a lifelong learner committed to excellence in my field, I have pursued a diverse range of certifications to continually expand my knowledge and skills. These certifications represent not only my dedication to professional development but also my passion for staying abreast of the latest advancements in healthcare and medical science. Each certificate signifies hours of rigorous study, practical application, and a commitment to upholding the highest standards of patient care. I am proud to share these achievements as a testament to my ongoing pursuit of excellence in service to others.
-
-I am a dedicated military medic with extensive experience providing medical care in challenging and austere environments. Throughout my service, I have demonstrated proficiency in emergency medicine, trauma care, and patient evacuation, contributing to mission success and the well-being of fellow service members.
-
-- [Association for Molecular Pathology Certificate](link_to_pdf)
-- [Biosimilar Insulin Certificate](link_to_pdf)
-- [Clinical Pharmacology Certificate](link_to_pdf)
-- [Emergency and Critical Care Certificate](link_to_pdf)
-- [Epidemiology - WHO Certificate](link_to_pdf)
-- [Harvard School of Medicine Certificate](link_to_pdf)
-- [HealthPro Advantage Certificate](link_to_pdf)
-- [Immuno-engineering Certificate](link_to_pdf)
-- [Medical Library Association Certificate](link_to_pdf)
-- [Next-Generation Sequencing Certificate](link_to_pdf)
-- [Stanford University School of Medicine - Cancer Certificate](link_to_pdf)
-- [Stanford University School of Medicine Transcript Credit Summary Certificate](link_to_pdf)
-
-## Education
-
-- Bachelor of Science in Nursing, [University Name], [Year of Graduation]
-- Advanced Combat Medic Course, [Military Medical Training Center], [Year]
-
-## Military Experience
-
-### Combat Medic, [Unit Name], [Start Date] - Present
-
-...
-
-## Skills
-
-...
-
-## Projects
-
-...
-
-## Awards & Decorations
-
-...
-
-## Contact
-
-- Email: mariarodriguez@example.com
-- LinkedIn: [linkedin.com/in/mariarodriguez]
-- Website: [www.medicmariarodriguez.com]
