@@ -22,7 +22,8 @@ Throughout my service in the Namibian Defence Force (NDF), I have demonstrated p
 - Big Data, [Istanbul University](https://www.istanbul.edu.tr/en/), [2014]
 - Bioengineering, [Cyprus International University](https://www.ciu.edu.tr/en), [2017-]
 - Master of Medicines (MMed), [Kharkiv National Medical University](https://knmu.edu.ua/en/), [2021]
-As a lifelong learner committed to excellence in my field, I have pursued a diverse range of certifications to continually expand my knowledge and skills. These certifications represent not only my dedication to professional development but also my passion for staying abreast of the latest advancements in healthcare and medical science. Each certificate signifies hours of rigorous study, practical application, and a commitment to upholding the highest standards of patient care. I am proud to share these achievements as a testament to my ongoing pursuit of excellence in service to others.
+
+As a lifelong learner committed to excellence and staying ahead of the curve in the medical field, I have pursued a diverse range of certifications to continually expand my knowledge and skills. These certifications represent not only my dedication to professional development but also my passion for staying abreast of the latest advancements in healthcare and medical science. I am proud to share these achievements as a testament to my ongoing pursuit of excellence in service to others.
 
 I am a dedicated military medic with extensive experience providing medical care in challenging and austere environments. Throughout my service, I have demonstrated proficiency in emergency medicine, trauma care, and patient evacuation, contributing to mission success and the well-being of fellow service members.
 
