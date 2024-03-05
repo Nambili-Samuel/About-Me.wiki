@@ -7,7 +7,7 @@ One of the most significant events in my life was my military training. As a you
 
 <div style="overflow: hidden; clear: both;">
     <div style="float: left; margin-right: 10px;">
-        <img src="[image_url](https://buffer.com/cdn-cgi/image/w=1000,fit=contain,q=90,f=auto/library/content/images/size/w1200/2023/10/free-images.jpg)" alt="Image" style="width: 200px; height: 200px;">
+        <img src="https://buffer.com/cdn-cgi/image/w=1000,fit=contain,q=90,f=auto/library/content/images/size/w1200/2023/10/free-images.jpg" alt="Image" style="width: 200px; height: 200px;">
     </div>
     <div style="overflow: hidden;">
         <p>Caption text goes here...</p>
