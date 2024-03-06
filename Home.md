@@ -7,15 +7,6 @@ One of the most significant events in my life was my military training. As a you
 
 My military experience has been a defining moment in my life, it taught me valuable life lessons that I continue to apply in my everyday life. It also helped me to become a better leader, a more disciplined person, and a more patriotic citizen.
 
-<div style="overflow: hidden; clear: both;">
-    <div style="float: left; margin-right: 10px;">
-        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbM-Iaa97vfT6cJa6F0dcYpN2JiwreltvO26VPmlr7a_d8IuSG5YEDKPNtstxXzTO7O6snofqG3lsMjHtBsj1vg2LP3twSfd5Sok7NNLcYDX7AB2entIv_dU-x5GV3yDxOFcejqf9WP5qC7R21Ut_q0YX4-zvZXilvhWGUvVffhCIGgY7hrkDMhBLKj0dT/s16000/15085619_1216342168389156_6898497714150218170_n.jpg" alt="Image" style="width: 200px; height: 200px;">
-    </div>
-    <div style="overflow: hidden;">
-        <p>Caption text goes here...</p>
-        <p>Additional text...</p>
-    </div>
-</div>
 Throughout my service in the Namibian Defence Force (NDF), I have demonstrated proficiency in emergency medicine, trauma care, and patient evacuation, contributing to mission success and the well-being of fellow service members. As a combat medic, I provide frontline medical support to military personnel in combat and training environments. My responsibilities include:
 
 - Administering emergency medical treatment and dispersing treatment to members of the armed forces.
