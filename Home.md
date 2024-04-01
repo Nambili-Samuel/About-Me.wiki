@@ -27,7 +27,7 @@ As a lifelong learner committed to excellence and staying ahead of the curve in 
 
 I am a dedicated military medic with extensive experience providing medical care in challenging and austere environments. Throughout my service, I have demonstrated proficiency in emergency medicine, trauma care, and patient evacuation, contributing to mission success and the well-being of fellow service members.
 
-## Certifications
+## Medical Certifications
 
 - [Association for Molecular Pathology - Certification](https://github.com/nambilisamuel/Certifications/blob/main/Association%20for%20Molecular%20Pathology.pdf)
 - [International Diabetes Federation- Certification](https://github.com/nambilisamuel/Certifications/blob/main/Biosimilar%20Insulin.pdf)
@@ -39,6 +39,8 @@ I am a dedicated military medic with extensive experience providing medical care
 - [Next-Generation Sequencing - Certification](https://github.com/nambilisamuel/Certifications/blob/main/Next-Generation%20Sequencing.pdf)
 - [Stanford University School of Medicine - Certification](https://github.com/nambilisamuel/Certifications/blob/main/HealthPro%20Advantage.pdf)
 - [Stanford University School of Medicine - Transcript Summary](https://github.com/nambilisamuel/Certifications/blob/main/Stanford%20University%20School%20of%20Medicine%20Transcript%20Credit%20Summary.pdf)
+
+## Technical Certifications
 
 ## Experience
 
@@ -64,13 +66,8 @@ Developed and implemented a comprehensive TCCC training program for unit personn
 
 Led a team of medics in conducting medical readiness assessments and health screenings for deploying units, ensuring personnel readiness for operational deployments.
 
-## Certifications
 
-- Combat Medical Badge
-- Army Commendation Medal (x2)
-- Army Achievement Medal (x3)
-
-## Contact
+## Media
 
 - Email: samuelnambili@gmail.com
 - LinkedIn: [linkedin.com/in/nambilisamuel]
