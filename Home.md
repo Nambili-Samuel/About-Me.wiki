@@ -27,6 +27,8 @@ As a lifelong learner committed to excellence and staying ahead of the curve in 
 
 I am a dedicated military medic with extensive experience providing medical care in challenging and austere environments. Throughout my service, I have demonstrated proficiency in emergency medicine, trauma care, and patient evacuation, contributing to mission success and the well-being of fellow service members.
 
+## Certifications
+
 - [Association for Molecular Pathology - Certification](https://github.com/nambilisamuel/Certifications/blob/main/Association%20for%20Molecular%20Pathology.pdf)
 - [International Diabetes Federation- Certification](https://github.com/nambilisamuel/Certifications/blob/main/Biosimilar%20Insulin.pdf)
 - [National Institutes of Health - Certification](https://github.com/nambilisamuel/Certifications/blob/main/Clinical%20Pharmacology.pdf)
