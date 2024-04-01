@@ -50,21 +50,22 @@ I am a dedicated military medic with extensive experience providing medical care
 
 ## Skills
 
-- Combat casualty care and trauma management
-- Emergency medical treatment and triage
-- Patient assessment and primary care
-- Medical evacuation and transport
-- Leadership and teamwork in high-stress environments
-
-## Projects
-
-### Tactical Combat Casualty Care (TCCC) Training Program
-
-Developed and implemented a comprehensive TCCC training program for unit personnel, enhancing their ability to provide lifesaving medical care in combat situations.
-
-### Medical Readiness Initiative
-
-Led a team of medics in conducting medical readiness assessments and health screenings for deploying units, ensuring personnel readiness for operational deployments.
+- Battlefield and Trauma Management
+- First-aid and Emergency medical treatment
+- Primary Healthcare
+- Epidemiology and Disease Control
+- Hygiene and Sanitation
+- Next Generation Sequences
+- DNA Profiling
+- Medical Evacuation and Transport
+- Leadership and teamwork
+- Criminal Procedure Enforcement
+- Crowd Control
+- Security Operations
+- Data Science
+- Cyber Security
+- Crime investigation
+- Crime Prevention
 
 
 ## Media
